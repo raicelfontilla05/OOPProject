@@ -104,7 +104,7 @@ public class Main {
         double fee = v.calculateFee(hours);
 
         // Display Exit Summary
-        System.out.println("\n========== EXIT RECEIPT ==========");
+        System.out.println("\n========== EXIT RECEIPT ============");
         System.out.println("Ticket ID:    " + v.getTicketID());
         System.out.println("Plate Number: " + v.getPlateNumber());
         System.out.println("Duration:     " + hours + " Hour(s)");
